@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curió Ofertas — Achados Verificados no Histórico Real</title>
+  <meta name="description" content="Ofertas reais monitoradas no histórico de preços com transparência (#publi). Receba alertas grátis no Telegram @curioofertas." />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased min-h-screen">
+  <header class="border-b border-slate-800 bg-gradient-to-b from-emerald-950/50 to-slate-950">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-center">
+      <div class="inline-flex items-center gap-2 rounded-full border border-emerald-500/40 bg-emerald-500/10 px-3 py-1 text-xs font-semibold text-emerald-300 mb-3">
+        🐦 CURIÓ OFERTAS · #publi
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+        Achados Verificados no Histórico Real
+      </h1>
+      <p class="mt-2 text-sm text-slate-300 max-w-xl mx-auto">
+        Monitoramos preços reais (PIX + cartão) nas maiores lojas do Brasil. Sem falsa promoção.
+        Atualizado em <strong>25/11/2026 às 16:19</strong>.
+      </p>
+
+      <div class="mt-5 flex flex-wrap justify-center gap-3">
+        <a href="https://t.me/curioofertas" target="_blank" rel="noopener noreferrer"
+           class="rounded-xl bg-sky-500 hover:bg-sky-400 px-5 py-2.5 text-sm font-bold text-slate-950 transition shadow-lg">
+          📢 Entrar no Telegram (@curioofertas)
+        </a>
+        <a href="https://t.me/CurioOfertasBot?start=radar" target="_blank" rel="noopener noreferrer"
+           class="rounded-xl border border-emerald-400/50 bg-emerald-500/15 hover:bg-emerald-500/25 px-5 py-2.5 text-sm font-bold text-emerald-200 transition">
+          🎯 Criar Alerta de Preço Grátis
+        </a>
+        <a href="https://instagram.com/curio.ofertas" target="_blank" rel="noopener noreferrer"
+           class="rounded-xl border border-fuchsia-400/40 bg-fuchsia-500/10 hover:bg-fuchsia-500/20 px-5 py-2.5 text-sm font-semibold text-fuchsia-200 transition">
+          📸 @curio.ofertas
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-6">
+    <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 mb-6">
+      <input id="search-input" type="search" placeholder="🔎 Filtrar produto ou loja (ex.: Magalu, Panela, PS5...)"
+             class="flex-1 rounded-xl border border-slate-700 bg-slate-900 px-4 py-2.5 text-sm text-white focus:border-emerald-400 focus:outline-none" />
+      <div class="flex flex-wrap gap-2">
+        <button data-niche="all" class="niche-btn rounded-full border border-emerald-400 bg-emerald-500/20 px-3.5 py-1.5 text-xs font-semibold text-emerald-200">
+          Todas (24)
+        </button>
+        <button data-niche="casa" class="niche-btn rounded-full border border-slate-700 bg-slate-900 px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:border-emerald-400 transition">#casa</button><button data-niche="eletronicos" class="niche-btn rounded-full border border-slate-700 bg-slate-900 px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:border-emerald-400 transition">#eletronicos</button><button data-niche="games" class="niche-btn rounded-full border border-slate-700 bg-slate-900 px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:border-emerald-400 transition">#games</button><button data-niche="hardware" class="niche-btn rounded-full border border-slate-700 bg-slate-900 px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:border-emerald-400 transition">#hardware</button><button data-niche="smartphones" class="niche-btn rounded-full border border-slate-700 bg-slate-900 px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:border-emerald-400 transition">#smartphones</button>
+      </div>
+    </div>
+
+    <section id="offers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="casa" data-search="panela de pressão elétrica brinox ceramic life 6 litros 220v brinox">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Brinox</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-21% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://brinox.vteximg.com.br/arquivos/ids/285299/panela-de-pressao-eletrica-brinox-ceramic-life-6-litros-220v_0.jpg?v=639191229985630000" alt="Panela de Pressão Elétrica Brinox Ceramic Life 6 Litros 220V" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Panela de Pressão Elétrica Brinox Ceramic Life 6 Litros 220V</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 599,99</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 473,67</span>
+                        
+                      </div>
+                      
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.brinox.com.br/panela-de-pressao-eletrica-brinox-ceramic-life-6-litros-220v/p" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="casa" data-search="kit 3 cestos organizadores de bambu multiuso com forro magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-20% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/kit-3-cestos-organizadores-de-bambu-multiuso-com-forro-kontuz/nawebutilidade/caixaorg02/9052694f09ea3e1645fed94807594ffa.jpeg" alt="Kit 3 Cestos Organizadores de Bambu Multiuso com Forro" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Kit 3 Cestos Organizadores de Bambu Multiuso com Forro</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 49,90</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 39,92</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 76,90 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/kit-3-cestos-organizadores-de-bambu-multiuso-com-forro-kontuz/p/eak909j353/ud/cxce/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="hardware" data-search="mouse optico sem fio recarregável usb led rgb wirelles usb note magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-30% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/mouse-optico-sem-fio-recarregavel-usb-led-rgb-wirelles-usb-note-prime/magaprimer/4cfea1d48b2e11ec86b04201ac185055/57463f1dd5ff5dffb7b9770a890be560.jpeg" alt="Mouse Optico Sem Fio Recarregável USB Led Rgb Wirelles Usb Note" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Mouse Optico Sem Fio Recarregável USB Led Rgb Wirelles Usb Note</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 41,99</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 29,44</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 41,99 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/mouse-optico-sem-fio-recarregavel-usb-led-rgb-wirelles-usb-note-prime/p/ekffd1g85f/in/rato/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="smartphones" data-search="apple iphone 16 256gb branco 6,1&quot; 48mp ios 5g magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-38% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/apple-iphone-16-256gb-branco-61-48mp-ios-5g/magazineluiza/238803500/813ec3352bc410934ee7b9142c82401c.jpg" alt="Apple iPhone 16 256GB Branco 6,1&quot; 48MP iOS 5G" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Apple iPhone 16 256GB Branco 6,1&quot; 48MP iOS 5G</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 9.458,90</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 5.887,78</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 9.458,90 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/apple-iphone-16-256gb-branco-61-48mp-ios-5g/p/238803500/te/ip16/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="casa" data-search="escorredor de louca cozinha 13 pratos copo duplo 2 andares porta talheres magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-15% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/escorredor-de-louca-cozinha-13-pratos-copo-duplo-2-andares-porta-talheres-metaltru/lojasestreladolar/15813778910/be372920a8eb70e2c3f0ca73bf784f9d.jpeg" alt="Escorredor De Louca Cozinha 13 Pratos Copo Duplo 2 Andares Porta Talheres" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Escorredor De Louca Cozinha 13 Pratos Copo Duplo 2 Andares Porta Talheres</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 31,99</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 27,19</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 31,99 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/escorredor-de-louca-cozinha-13-pratos-copo-duplo-2-andares-porta-talheres-metaltru/p/gej8e2k08j/ud/espt/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="casa" data-search="panela de arroz elétrica 3l preta midea magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-36% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/panela-de-arroz-eletrica-3l-preta-midea/mideacarrier/pae30p1/947bcba8f41b43530d84d05e30af0617.jpeg" alt="Panela de Arroz Elétrica 3L Preta Midea" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Panela de Arroz Elétrica 3L Preta Midea</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 249,00</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 159,00</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 249,00 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/panela-de-arroz-eletrica-3l-preta-midea/p/cccc1kcjc3/ep/elpz/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="smartphones" data-search="apple iphone 15 256gb azul 6,1&quot; 48mp ios 5g magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-37% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/apple-iphone-15-256gb-azul-61-48mp-ios-5g/magazineluiza/238035700/b2bbf839d79054d55048fa58c77b2d59.jpg" alt="Apple iPhone 15 256GB Azul 6,1&quot; 48MP iOS 5G" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Apple iPhone 15 256GB Azul 6,1&quot; 48MP iOS 5G</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 8.099,00</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 5.110,00</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 8.099,00 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/apple-iphone-15-256gb-azul-61-48mp-ios-5g/p/238035700/te/ip15/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="smartphones" data-search="apple iphone 16e 128gb preto 6,1&quot; 48mp ios 5g magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-40% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/apple-iphone-16e-128gb-preto-61-48mp-ios-5g/magazineluiza/240060000/7fe460f151da3de368cff1e38778189d.jpg" alt="Apple iPhone 16e 128GB Preto 6,1&quot; 48MP iOS 5G" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Apple iPhone 16e 128GB Preto 6,1&quot; 48MP iOS 5G</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 5.799,00</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 3.499,00</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 5.799,00 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/apple-iphone-16e-128gb-preto-61-48mp-ios-5g/p/240060000/te/i16e/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="casa" data-search="tampa flip top - nutribullet 600w e 900w unknown">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Unknown</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-85% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://www.nutribulletbrasil.com.br/cdn/shop/files/tampa-flip-top.47072702300405_1024x.webp?v=1761074935" alt="Tampa Flip Top - Nutribullet 600W E 900W" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Tampa Flip Top - Nutribullet 600W E 900W</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 319,99</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 48,49</span>
+                        
+                      </div>
+                      
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.nutribulletbrasil.com.br/products/tampa-flip-top-nutribuller-600w-e-900w" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="casa" data-search="tampa flip top - nutribullet 600w e 900w unknown">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Unknown</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-85% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://www.nutribulletbrasil.com.br/cdn/shop/files/tampa-flip-top.47072702300405_1024x.webp?v=1761074935" alt="Tampa Flip Top - Nutribullet 600W E 900W" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Tampa Flip Top - Nutribullet 600W E 900W</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 319,99</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 48,49</span>
+                        
+                      </div>
+                      
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.nutribulletbrasil.com.br/products/tampa-flip-top-nutribuller-600w-e-900w?variant=47072702300405" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="casa" data-search="porta pão bambu tampa retrátil armazenamento cozinha organizador magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-20% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/porta-pao-bambu-tampa-retratil-armazenamento-cozinha-organizador-brinqlar/cnmshop2/p5344/8814a92c1509cd5367ed166722f93c29.jpeg" alt="Porta Pão Bambu Tampa Retrátil Armazenamento Cozinha Organizador" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Porta Pão Bambu Tampa Retrátil Armazenamento Cozinha Organizador</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 59,90</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 47,92</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 189,00 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/porta-pao-bambu-tampa-retratil-armazenamento-cozinha-organizador-brinqlar/p/gb4303e53f/ud/popb/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="casa" data-search="jogo de 6 copos em vidro 350ml ideal para água, suco e drinks magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-60% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/jogo-de-6-copos-em-vidro-350ml-ideal-para-agua-suco-e-drinks-rio-glass/suascomprasshop/15831245898/403c759f9f768029e2495c2fe35c0864.jpeg" alt="Jogo De 6 Copos em Vidro 350ml Ideal Para Água, Suco e Drinks" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Jogo De 6 Copos em Vidro 350ml Ideal Para Água, Suco e Drinks</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 69,90</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 28,00</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 69,90 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/jogo-de-6-copos-em-vidro-350ml-ideal-para-agua-suco-e-drinks-rio-glass/p/fc83bebj33/ud/coas/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="casa" data-search="jogo panelas tramontina com frigideiras antiaderentes e panela pressão magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-20% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/jogo-panelas-tramontina-com-frigideiras-antiaderentes-e-panela-pressao/cnmshop2/p11903/49136a58a48d472814e17e9939c973a9.jpeg" alt="Jogo Panelas Tramontina Com Frigideiras Antiaderentes E Panela Pressão" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Jogo Panelas Tramontina Com Frigideiras Antiaderentes E Panela Pressão</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 599,90</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 479,92</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 880,00 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/jogo-panelas-tramontina-com-frigideiras-antiaderentes-e-panela-pressao/p/gf0bba4bj6/ud/cjpn/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="casa" data-search="jogo de panelas tramontina 13 peças com panela de pressão e utensílios magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-20% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/jogo-de-panelas-tramontina-13-pecas-com-panela-de-pressao-e-utensilios/cnmshop2/p11859/bbe85f0c7cb1e758bece70d19d14a0f3.jpeg" alt="Jogo De Panelas Tramontina 13 Peças Com Panela De Pressão e Utensílios" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Jogo De Panelas Tramontina 13 Peças Com Panela De Pressão e Utensílios</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 566,00</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 452,80</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 748,00 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/jogo-de-panelas-tramontina-13-pecas-com-panela-de-pressao-e-utensilios/p/bh4kcj5a7j/ud/cjpn/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="games" data-search="jogo god of war hits ps4 magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-49% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/jogo-god-of-war-hits-ps4-sony/kabum/107474/374cfe99940372543d2e6baf4df187e3.jpeg" alt="Jogo God of War Hits PS4" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Jogo God of War Hits PS4</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 132,12</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 67,84</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 132,12 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/jogo-god-of-war-hits-ps4-sony/p/kkcb689g0f/ga/jgvd/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="games" data-search="jogo the last of us remastered hits ps4 magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-49% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/jogo-the-last-of-us-remastered-hits-ps4-naughty-dog/kabum/100289/f0d41a13b86eaeb0730840a47f2dd56e.jpeg" alt="Jogo The Last of Us Remastered Hits PS4" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Jogo The Last of Us Remastered Hits PS4</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 132,12</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 67,84</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 132,12 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/jogo-the-last-of-us-remastered-hits-ps4-naughty-dog/p/gbe4k620aa/ga/jgpn/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="games" data-search="suporte carregador base para 2 controles compativel com play 5 e ps5 magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-15% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/suporte-carregador-base-para-2-controles-compativel-com-play-5-e-ps5-rhos/danielinforeeletronicos/15146577814/26965805eb65b581131178f0585dad48.jpeg" alt="Suporte Carregador Base Para 2 Controles Compativel com play 5 e ps5" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Suporte Carregador Base Para 2 Controles Compativel com play 5 e ps5</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 78,99</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 67,14</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 78,99 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/suporte-carregador-base-para-2-controles-compativel-com-play-5-e-ps5-rhos/p/hj9k2gab3b/ga/pltt/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="games" data-search="controle nintendo switch pro controller - hacafssk2 magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-27% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/controle-nintendo-switch-pro-controller-hacafssk2/kabum/178103/147e451439667836e7f2dd2c77c42484.jpg" alt="Controle Nintendo Switch Pro Controller - HACAFSSK2" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Controle Nintendo Switch Pro Controller - HACAFSSK2</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 459,87</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 336,62</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 459,87 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/controle-nintendo-switch-pro-controller-hacafssk2/p/jke8783h3e/ga/ntdo/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="hardware" data-search="cartão de memória 128gb classe 10 u3 orbitronic magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-36% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/cartao-de-memoria-128gb-classe-10-u3-orbitronic/clicamundo/7/f04165a42e00c55d1641ed37de102bf0.jpeg" alt="Cartão De Memória 128gb Classe 10 U3 Orbitronic" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Cartão De Memória 128gb Classe 10 U3 Orbitronic</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 250,50</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 160,65</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 250,50 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/cartao-de-memoria-128gb-classe-10-u3-orbitronic/p/ka896de58g/in/ctdm/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="hardware" data-search="kit 4 tintas t544 para impressoras epson l3110 l3150 l3210 l3250 magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-15% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/kit-4-tintas-t544-para-impressoras-epson-l3110-l3150-l3210-l3250-kora/guaramirimsuprimentos/mgz37/5ba01370854a9d17829331acb27388fa.jpeg" alt="Kit 4 Tintas T544 Para Impressoras Epson L3110 L3150 L3210 L3250" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Kit 4 Tintas T544 Para Impressoras Epson L3110 L3150 L3210 L3250</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 135,00</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 114,75</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 190,00 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/kit-4-tintas-t544-para-impressoras-epson-l3110-l3150-l3210-l3250-kora/p/ekb9jebehk/in/gfdt/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="eletronicos" data-search="suporte para tv universal led lcd 28 32 39 40 42 43 50 55 60 65 71 100 polegadas magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-15% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/suporte-para-tv-universal-led-lcd-28-32-39-40-42-43-50-55-60-65-71-100-polegadas-brasforma/componentescl/15841447226/87940704a5dd2aa704233ac0a89623b7.jpeg" alt="Suporte Para Tv Universal Led Lcd 28 32 39 40 42 43 50 55 60 65 71 100 Polegadas" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Suporte Para Tv Universal Led Lcd 28 32 39 40 42 43 50 55 60 65 71 100 Polegadas</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 19,00</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 16,15</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 22,19 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/suporte-para-tv-universal-led-lcd-28-32-39-40-42-43-50-55-60-65-71-100-polegadas-brasforma/p/ggeg17a163/et/sufx/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="casa" data-search="aspirador de pó vertical sem fio electrolux ergorapido 2 em 1 bocal pet até 45 min dourado (erg26) magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-22% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/aspirador-de-po-vertical-sem-fio-electrolux-ergorapido-2-em-1-bocal-pet-ate-45-min-dourado-erg26/electrolux/2002980/99320560a46560727c2fb404a235b0e6.jpg" alt="Aspirador de Pó Vertical Sem Fio Electrolux Ergorapido 2 em 1 Bocal Pet até 45 min Dourado (ERG26)" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Aspirador de Pó Vertical Sem Fio Electrolux Ergorapido 2 em 1 Bocal Pet até 45 min Dourado (ERG26)</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 1.159,90</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 899,90</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 1.159,90 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/aspirador-de-po-vertical-sem-fio-electrolux-ergorapido-2-em-1-bocal-pet-ate-45-min-dourado-erg26/p/dg27ae0gh0/ep/apdv/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="casa" data-search="aspirador de pó 2 em 1 mondial 1100w turbo cycle magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-15% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/aspirador-de-po-2-em-1-mondial-1100w-turbo-cycle-ap-36-vermelho-e-preto/magazineluiza/237623300/5c7ec9b2822a4f8024715ed197d6f191.jpg" alt="Aspirador de Pó 2 em 1 Mondial 1100W Turbo Cycle" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Aspirador de Pó 2 em 1 Mondial 1100W Turbo Cycle</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 140,58</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 119,49</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 140,58 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/aspirador-de-po-2-em-1-mondial-1100w-turbo-cycle-ap-36-vermelho-e-preto/p/237623300/ep/elat/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+
+                <article class="offer-card flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden shadow-lg hover:border-emerald-500/40 transition"
+                         data-niche="smartphones" data-search="carregador turbo fonte 20w usb-c+ cabo tipo-c compatível com iphone 15 15 pro 15 plus magalu">
+                  <div>
+                    <div class="flex items-center justify-between px-4 pt-3 pb-2 text-[11px]">
+                      <span class="rounded-full bg-sky-500/15 border border-sky-400/30 px-2.5 py-0.5 font-semibold text-sky-300">Magalu</span>
+                      <div class="flex items-center gap-1.5">
+                        <span class="rounded-full bg-slate-800 px-2 py-0.5 text-slate-300">#publi</span>
+                        <span class="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[11px] font-bold text-emerald-300">-15% OFF</span>
+                      </div>
+                    </div>
+                    <div class="mx-4 rounded-xl bg-white h-48 flex items-center justify-center p-3">
+                      <img src="https://a-static.mlcdn.com.br/800x800/carregador-turbo-fonte-20w-usb-c-cabo-tipo-c-compativel-com-iphone-15-15-pro-15-plus-agold/santoficial/20wcompleto15/f969e25e9c058e2d7491df2f1aeec656.jpeg" alt="Carregador Turbo Fonte 20w Usb-c+ Cabo Tipo-c Compatível com iphone 15 15 pro 15 plus" loading="lazy" class="max-h-44 max-w-full object-contain" />
+                    </div>
+                    <div class="p-4">
+                      <h2 class="text-sm font-semibold text-white line-clamp-2 min-h-[2.5rem]">Carregador Turbo Fonte 20w Usb-c+ Cabo Tipo-c Compatível com iphone 15 15 pro 15 plus</h2>
+                      <div class="mt-2 flex items-baseline gap-2 flex-wrap">
+                        <span class="text-xs line-through text-slate-500">De R$ 37,00</span>
+                      </div>
+                      <div class="flex items-baseline flex-wrap">
+                        <span class="text-2xl font-extrabold text-emerald-400">R$ 31,45</span>
+                        <span class="text-xs font-semibold text-sky-300 ml-1">no PIX</span>
+                      </div>
+                      <div class="text-xs text-sky-300">ou R$ 90,00 no cartão</div>
+                    </div>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a href="https://www.magazinevoce.com.br/magazinecurioofertas/carregador-turbo-fonte-20w-usb-c-cabo-tipo-c-compativel-com-iphone-15-15-pro-15-plus-agold/p/edj6d324fj/te/cgpc/?utm_source=lucreator&amp;utm_medium=link_afiliado&amp;utm_campaign=divulgacao_influencer" target="_blank" rel="noopener noreferrer sponsored"
+                       class="block w-full text-center rounded-xl bg-emerald-500 hover:bg-emerald-400 py-2.5 text-xs font-bold text-slate-950 transition">
+                      🛒 IR PARA A OFERTA
+                    </a>
+                  </div>
+                </article>
+                
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800 mt-12 py-8 px-4 text-center text-xs text-slate-400 max-w-4xl mx-auto space-y-2">
+    <p>
+      <strong>Transparência &amp; Publicidade (#publi / CONAR / CDC Art. 36):</strong>
+      O Curió Ofertas participa de programas de afiliados (Magalu, Mercado Livre, Lomadee e parceiros).
+      Ao comprar pelos links desta página, podemos receber uma comissão sem nenhum custo adicional para você.
+    </p>
+    <p>Os preços e estoques são dinâmicos e conferidos no momento da coleta, podendo mudar a qualquer instante na loja parceira.</p>
+  </footer>
+
+  <script>
+    let activeNiche = 'all';
+    const searchInput = document.getElementById('search-input');
+    const cards = Array.from(document.querySelectorAll('.offer-card'));
+    const buttons = Array.from(document.querySelectorAll('.niche-btn'));
+
+    function applyFilters() {
+      const q = (searchInput.value || '').trim().toLowerCase();
+      cards.forEach((card) => {
+        const matchesNiche = activeNiche === 'all' || card.dataset.niche === activeNiche;
+        const matchesQuery = !q || (card.dataset.search || '').includes(q);
+        card.style.display = (matchesNiche && matchesQuery) ? '' : 'none';
+      });
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeNiche = btn.dataset.niche || 'all';
+        buttons.forEach((b) => {
+          const on = b === btn;
+          b.className = on
+            ? 'niche-btn rounded-full border border-emerald-400 bg-emerald-500/20 px-3.5 py-1.5 text-xs font-semibold text-emerald-200'
+            : 'niche-btn rounded-full border border-slate-700 bg-slate-900 px-3.5 py-1.5 text-xs font-medium text-slate-300 hover:border-emerald-400 transition';
+        });
+        applyFilters();
+      });
+    });
+    searchInput.addEventListener('input', applyFilters);
+  </script>
+</body>
+</html>
